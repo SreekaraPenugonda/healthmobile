@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.idp.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/symptomCheckFragment"
+        android:name="com.example.idp.symptomcheck.SymptomCheckFragment"
+        android:label="Symptom Check"
+        tools:layout="@layout/fragment_symptom_check">
+        <action
+            android:id="@+id/action_symptomCheckFragment_to_resultsFragment"
+            app:destination="@id/resultsFragment" />
+    </fragment>
+
+    <include app:graph="@navigation/health_info_nav" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.idp.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_symptomHistoryFragment"
+            app:destination="@id/symptomHistoryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultsFragment"
+        android:name="com.example.idp.results.ResultsFragment"
+        android:label="Results"
+        tools:layout="@layout/fragment_results">
+        <argument
+            android:name="categorizationResult"
+            app:argType="com.example.idp.logic.SymptomCategorizer$CategorizationResult[]" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/symptomHistoryFragment"
+        android:name="com.example.idp.history.SymptomHistoryFragment"
+        android:label="Symptom History"
+        tools:layout="@layout/fragment_symptom_history" />
+
+</navigation>

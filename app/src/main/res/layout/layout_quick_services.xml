@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/quickServicesTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/home_quick_services_title"
+        android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+    <GridLayout
+        android:id="@+id/quickServicesGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:layout_marginTop="@dimen/spacing_medium">
+
+        <!-- Quick Service Cards will be added here -->
+
+    </GridLayout>
+</LinearLayout>

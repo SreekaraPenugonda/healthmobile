@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/health_info_nav"
+    app:startDestination="@id/healthInfoFragment">
+
+    <fragment
+        android:id="@+id/healthInfoFragment"
+        android:name="com.example.idp.healthinfo.HealthInfoFragment"
+        android:label="Health Info"
+        tools:layout="@layout/fragment_health_info">
+        <action
+            android:id="@+id/action_healthInfoFragment_to_medicinalGenresFragment"
+            app:destination="@id/medicinalGenresFragment" />
+        <action
+            android:id="@+id/action_healthInfoFragment_to_doctorInfoFragment"
+            app:destination="@id/doctorInfoFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/medicinalGenresFragment"
+        android:name="com.example.idp.healthinfo.MedicinalGenresFragment"
+        android:label="Medicinal Genres"
+        tools:layout="@layout/fragment_medicinal_genres">
+        <action
+            android:id="@+id/action_medicinalGenresFragment_to_medicinesFragment"
+            app:destination="@id/medicinesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/medicinesFragment"
+        android:name="com.example.idp.healthinfo.MedicinesFragment"
+        android:label="Medicines"
+        tools:layout="@layout/fragment_medicines">
+        <argument
+            android:name="medicines"
+            app:argType="com.example.idp.healthinfo.data.Medicine[]" />
+        <action
+            android:id="@+id/action_medicinesFragment_to_medicineDetailFragment"
+            app:destination="@id/medicineDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/medicineDetailFragment"
+        android:name="com.example.idp.healthinfo.MedicineDetailFragment"
+        android:label="Medicine Details"
+        tools:layout="@layout/fragment_medicine_detail">
+        <argument
+            android:name="medicine"
+            app:argType="com.example.idp.healthinfo.data.Medicine" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/doctorInfoFragment"
+        android:name="com.example.idp.healthinfo.DoctorInfoFragment"
+        android:label="Doctor Info"
+        tools:layout="@layout/fragment_doctor_info" />
+
+</navigation>

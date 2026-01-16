@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">IDP</string>
+    <string name="home_quick_services_title">Quick Services</string>
+
+    <string name="home_greeting_morning">Good Morning</string>
+    <string name="home_greeting_afternoon">Good Afternoon</string>
+    <string name="home_greeting_evening">Good Evening</string>
+    <string name="home_greeting_default">Hello</string>
+
+    <string name="home_quote_1">The greatest wealth is health.</string>
+    <string name="home_quote_2">A healthy outside starts from the inside.</string>
+    <string name="home_quote_3">Take care of your body. It\'s the only place you have to live.</string>
+
+    <string name="normal_tone">This may be dangerous</string>
+    <string name="emergency_safe_tone">Your inputs suggest you may benefit from immediate professional care.</string>
+</resources>

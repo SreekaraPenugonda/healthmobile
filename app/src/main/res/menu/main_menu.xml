@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_about_us"
+        android:title="About Us"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_help_and_support"
+        android:title="Help and Support"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_theme_selector"
+        android:title="Select Theme"
+        app:showAsAction="never" />
+</menu>
